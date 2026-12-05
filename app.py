@@ -298,7 +298,7 @@ function link(i){const a=el('a',i.title);if(i.src)a.append(el('small',' · '+i.s
 const LZ={};
 document.querySelectorAll('.bar button').forEach(b=>b.onclick=()=>{document.querySelectorAll('.bar button,section').forEach(e=>e.classList.remove('on'));b.classList.add('on');$('#'+b.dataset.t).classList.add('on');scrollTo(0,0);(LZ[b.dataset.t]||(()=>{}))()});
 const h=new Date().getHours();
-$('#greet').textContent='नमस्ते, Neha 🙏';
+$('#greet').textContent='Welcome Yash Sir';
 $('#date').textContent=(h<12?'सुप्रभात':h<17?'शुभ दोपहर':'शुभ संध्या')+' · '+new Date().toLocaleDateString('en-IN',{weekday:'long',day:'numeric',month:'long'});
 
 /* tasks */
